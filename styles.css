@@ -1,0 +1,70 @@
+body{
+    height: 200vh;
+    background-color:rgb(66, 67, 68);
+}
+
+header{
+    display:flex; 
+    border-bottom: 1px solid rgb(134, 139, 141);
+    
+}
+
+.logo{
+    margin-right:auto;
+}
+
+nav{
+    display:flex;
+    position:relative;
+    align-items:center;
+    width:100%; 
+}
+a{
+    text-decoration:none;
+    color:inherit;
+}
+.nav-links {
+    position: absolute;
+    left: 40%;
+    transform: translateX(-50%);
+}
+
+
+.nav-links,ul,li{
+    display:flex;
+    gap:10px;
+    margin: 10px;
+    padding: 10px;
+  
+}
+
+.nav-buttons{ 
+    position: absolute;
+    margin-top:25px;
+    right: 100px;
+}
+
+.search-button{
+    border-radius: 55px;
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.sign-in-button{
+    padding: 10px 20px;
+    font-size: 17px;
+    border-radius: 55px;
+
+}
+
+.text{
+    margin-left:80px;
+}
+
+.illus{
+    position: absolute;
+    top: 15%;
+    left: 50%;
+
+}
